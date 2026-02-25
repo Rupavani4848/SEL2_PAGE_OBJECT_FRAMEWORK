@@ -100,3 +100,5 @@ Example:
 ## Author
 
 Automation framework built as part of Selenium Page Object + Test Framework Builder module.
+=======
+# SEL2_PAGE_OBJECT_FRAMEWORK
